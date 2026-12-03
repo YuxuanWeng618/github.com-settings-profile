@@ -11,6 +11,8 @@ export const site = {
   taglineCn: "设计师, 研究员",
   email: "CQWengyuxuan@outlook.com",
   lastUpdate: "Dec, 2026",
+  github: "https://github.com/YuxuanWeng618",
+  linkedin: "https://www.linkedin.com/in/yuxuan-weng-6a5924435/",
   googleScholar:
     "https://scholar.google.com/citations?view_op=list_works&hl=zh-TW&user=yqzwOIAAAAJ",
 };
