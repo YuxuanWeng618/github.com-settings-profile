@@ -10,7 +10,7 @@ export const site = {
   tagline: "Designer, Researcher",
   taglineCn: "设计师, 研究员",
   email: "CQWengyuxuan@outlook.com",
-  lastUpdate: "Nov, 2026",
+  lastUpdate: "Dec, 2026",
   googleScholar:
     "https://scholar.google.com/citations?view_op=list_works&hl=zh-TW&user=yqzwOIAAAAJ",
 };
@@ -1005,14 +1005,14 @@ export const about = {
   nameCn: "翁雨萱",
   pronunciation: "/yoo-shwen/",
   bioEn: [
-    "Hi, I'm Yuxuan! 👋 Basically, I'm a digital media artist and researcher. My main interests lie in Human-Computer Interaction, what we call 'More-than-Human Design', and ecological systems. I'm really fascinated by how we can bring together biomimicry, physical computing, and interactive storytelling. So, what I usually do is use physical prototyping and VR to explore new ways of preserving culture—essentially trying to bridge the gap between the physical and digital worlds.",
-    "As for my studies, I'm actually gearing up to start my Master's in Game Design, Art, and Technology at NTU in Singapore. It's quite an exciting joint program between their computing and art schools. Before this, I got my Bachelor's in Digital Media Art from the Beijing Institute of Fashion Technology. And right now, I'm also keeping busy as a student researcher for the HCI+ 2026 Summer Program.",
-    "When I'm not stuck in the lab or doing design work, I'm a pretty laid-back person. You'll usually find me skiing, listening to music, or just messing around with my cat. I'm also perfectly happy finding a cozy spot to just flop down and zone out. Oh, and to be completely honest, I'm a total booze enthusiast, so I'm always up for a good drink!",
+    "Hi there 👋! I’m a designer and researcher with a background in digital media art. These days, I’m interested in AI agents, agentic engineering, and human–computer interaction. I’m curious about how agents learn, use tools, and work through complex tasks, and how people can understand and take part in that process. I enjoy building interactive prototypes to turn research questions into something people can try out and test.",
+    "I’m currently an Agentic Engineering Intern at ModelBest, where I work on developing AutoSkill. I’m also pursuing a master’s degree in Game Design and Art Technology at Nanyang Technological University. I studied Digital Media Art at Beijing Institute of Fashion Technology and took part in a summer research program at Shanghai Jiao Tong University. My experience with interactive storytelling, physical computing, and VR still shapes how I think about and design intelligent systems.",
+    "Outside of research and development, I enjoy skiing, listening to music, and hanging out with my cat. I also love finding a cozy spot to switch off for a while, or catching up with friends over a drink.",
   ],
   bioCn: [
-    "Hi 你好👋！我是一名数字媒体艺术家与研究者，研究兴趣主要集中在人机交互、超越人类设计以及生态系统。我对仿生学原理、物理计算与交互叙事的跨界融合充满好奇。我致力于通过基于实证的物理原型制作与虚拟现实技术，探索文化保护的全新可能性，并在物理与数字世界之间构建新的联结。",
-    "我即将前往南洋理工大学（NTU）攻读游戏设计、艺术与技术理学硕士学位，该项目由计算与数据科学学院与艺术、设计与媒体学院联合开办。我本科毕业于北京服装学院数字媒体艺术专业。目前，我也是 HCI+ 2026 暑期科研项目的学生研究员。",
-    "在科研与设计之余，你会发现我热衷于滑雪、听音乐、陪我的猫玩耍、随时随地找个角落「瘫着」放空，或者愉快地小酌一杯。",
+    "Hi 你好👋！我是一名具有数字媒体艺术背景的设计师与研究者，目前关注 AI 智能体、Agentic Engineering 与人机交互。我对智能体如何学习、使用工具并完成复杂任务，以及人如何理解和参与这一过程充满好奇，也喜欢通过可交互的原型，把研究问题变成可以体验和检验的系统。",
+    "目前，我在面壁智能（ModelBest）担任 Agentic Engineering 实习生，负责 AutoSkill 项目的开发。同时，我在南洋理工大学（NTU）攻读游戏设计、艺术与技术理学硕士学位。我本科毕业于北京服装学院数字媒体艺术专业，曾在上海交通大学参与暑期科研项目。交互叙事、物理计算与虚拟现实的创作经历，也持续影响着我理解和设计智能系统的方式。",
+    "在研究与开发之外，我喜欢滑雪、听音乐、陪猫玩，也很享受找个舒服的角落放空，或者和朋友轻松地小酌一杯。",
   ],
   newsEn: [
     {
