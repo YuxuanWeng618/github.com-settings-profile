@@ -7,7 +7,7 @@
  * language flips because the two languages have different text lengths.
  */
 
-import { getLang } from "./lang.js?v=20261204-social";
+import { getLang } from "./lang.js?v=20261204-social-links";
 import { openLightbox } from "./preview.js?v=20260924d";
 
 const PHONE = "(max-width: 540px)";
